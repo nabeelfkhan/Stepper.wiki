@@ -10,6 +10,7 @@
 # Software Used:
 
 Raspbian Jessie 4.4
+Amazon Alexa Voice Service
 
 Libraries:
 
@@ -17,5 +18,4 @@ Libraries:
 * Flask-ask
 * WiringPi
 * WiringPi-Python
-* Amazon Voice Service
 * Ngrok
