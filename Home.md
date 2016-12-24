@@ -1,7 +1,5 @@
 # Welcome to the Stepper wiki
 
-This repository contains the steps to install the necessary dependencies on Raspbian Jessie.
-
 # Hardware used:
 *  Raspberry Pi Model 3 B
 *  2x Zytech 84 oz-in Bipolar Stepper Motors
@@ -10,6 +8,10 @@ This repository contains the steps to install the necessary dependencies on Rasp
 *  Amazon Echo Dot (Any Echo device will work)
 
 # Software Used:
+
+Raspbian Jessie 4.4
+
+Libraries:
 
 * Flask
 * Flask-ask
